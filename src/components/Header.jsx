@@ -6,7 +6,7 @@ export default function Header() {
                 <a className="brand-logo">React Shop</a>
                 <ul id="nav-mobile" className="right hide-on-med-and-down">
                     <li>
-                        <a href="https://github.com/rogenihumis/react-shop/tree/master"  target="_blank">Repo</a>
+                        <a href="https://github.com/rogenihumis/react-shop"  target="_blank">Repo</a>
                     </li>
                 </ul>
             </div>
