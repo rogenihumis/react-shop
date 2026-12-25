@@ -1,8 +1,8 @@
-import { CustomContext } from "./Shop";
+import { ShopContext } from "./context";
 import { useContext } from "react";
 
 export default function GoodsItem(props) {
-    const { addToBasket } = useContext(CustomContext);
+    const { addToBasket } = useContext(ShopContext);
     const {
         regularPrice,
         offerId,

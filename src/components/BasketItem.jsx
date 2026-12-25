@@ -1,8 +1,8 @@
-import { CustomContext } from "./Shop";
+import { ShopContext } from "./context";
 import { useContext } from "react";
 
 export default function BasketItem(props) {
-    const { removeFromBasket, incrementCount, decrementCount } = useContext(CustomContext);
+    const { removeFromBasket, incrementCount, decrementCount } = useContext(ShopContext);
     const { offerId, title, artist, regularPrice, quantity } = props;
     return (
         <li className="collection-item">

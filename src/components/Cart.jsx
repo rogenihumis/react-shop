@@ -1,8 +1,8 @@
-import { CustomContext } from "./Shop";
+import { ShopContext } from "./context";
 import { useContext } from "react";
 
 export default function Cart(props) {
-    const {handleBasketShow} = useContext(CustomContext);
+    const { handleBasketShow } = useContext(ShopContext);
     const { quantity = 0 } = props;
     //console.log(quantity)
 
