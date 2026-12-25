@@ -1,3 +1,4 @@
+import { API_URL } from "../config";
 export function reducer(state, { type, payload }) {
     switch (type) {
         case "CLOSE_ALERT":
@@ -52,9 +53,19 @@ export function reducer(state, { type, payload }) {
             return { ...state, order: newOrder };
         }
         case "HANDLE_BASKET_SHOW": {
-            return {...state, isBasketShow: !state.isBasketShow}
+            return { ...state, isBasketShow: !state.isBasketShow };
         }
-        default: 
+
+        case "GET_GOODS": {
+            fetch(API_URL)
+                .then((response) => response.json())
+                .then((data) => {
+                    let newData = data.data.entries;
+                    return { ...state, loading: false, goods: newData.filter((item) => item.tracks) };
+                });
+        }
+
+        default:
             return state;
     }
 }
