@@ -1,4 +1,4 @@
-import { createContext } from "react";
+
 import BasketList from "./BasketList";
 import { useState, useEffect } from "react";
 
@@ -7,7 +7,7 @@ import Preloader from "./Preloader";
 import GoodsList from "./GoodsList";
 import Cart from "./Cart";
 import Alert from "./Alert";
-export const CustomContext = createContext();
+
 
 export default function Shop() {
     const [goods, setGoods] = useState([]);
@@ -99,7 +99,7 @@ export default function Shop() {
     };
 
     return (
-        <CustomContext.Provider value={value}>
+       
             <main className="container content">
                 <Cart quantity={order.length} />
                 {loading ? <Preloader /> : <GoodsList goods={goods} />}
@@ -108,6 +108,6 @@ export default function Shop() {
 
                 {alertName && <Alert />}
             </main>
-        </CustomContext.Provider>
+      
     );
 }
